@@ -26,13 +26,13 @@ Welcome to my portfolio repository! This project showcases my work, skills, and 
 
 ### Backend
 
-- **Runtime**: Node.js
-- **Framework**: Express
-- **Dependencies**:
-  - `cors`: For handling Cross-Origin Resource Sharing
-  - `dotenv`: For managing environment variables
-  - `nodemailer`: For sending emails
-- **Deployment**: Hosted on [Railway](https://railway.app/)
+The contact form is handled by **Netlify Forms**, so there is no server to deploy or pay for:
+
+- The form is detected automatically by Netlify on deploy (`data-netlify="true"`).
+- Submissions are stored in the Netlify dashboard (Site configuration → Forms).
+- To receive them by email, add a **Form notification** (Site configuration → Forms → Form notifications → Email notification) with your address.
+
+> The `backend/` folder contains the original Express + Nodemailer service that used to run on Railway. It is kept for reference only and is no longer used by the site.
 
 ## 🌐 Live Preview
 
