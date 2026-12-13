@@ -137,19 +137,19 @@ import Socials from "./Socials.astro";
         messageElement.value = "";
       } else if (response.status === 404) {
         displayMessage(
-          "The form isn't active yet. Please email me at dvidaal@gmail.com",
+          "The form isn't active yet. Please email me at dianavidal.dev@gmail.com",
           "error"
         );
       } else {
         displayMessage(
-          "Error sending the message. You can also email me at dvidaal@gmail.com",
+          "Error sending the message. You can also email me at dianavidal.dev@gmail.com",
           "error"
         );
       }
     } catch (error) {
       console.error("Error:", error);
       displayMessage(
-        "Error sending the message. You can also email me at dvidaal@gmail.com",
+        "Error sending the message. You can also email me at dianavidal.dev@gmail.com",
         "error"
       );
     } finally {

@@ -43,7 +43,7 @@ You can view the live version of the portfolio at: [Diana Vidal's Portfolio](htt
 
 Feel free to reach out if you’d like to collaborate or have any questions:
 
-- **Email**: [dvidaal@gmail.com](mailto:dvidaal@gmail.com)
+- **Email**: [dianavidal.dev@gmail.com](mailto:dianavidal.dev@gmail.com)
 - **LinkedIn**: [https://www.linkedin.com/in/diana-vidal-gonzalez/](#)
 
 ---
