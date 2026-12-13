@@ -135,8 +135,16 @@ import Socials from "./Socials.astro";
         nameInput.value = "";
         emailInput.value = "";
         messageElement.value = "";
+      } else if (response.status === 404) {
+        displayMessage(
+          "The form isn't active yet. Please email me at dvidaal@gmail.com",
+          "error"
+        );
       } else {
-        displayMessage("Error sending the message", "error");
+        displayMessage(
+          "Error sending the message. You can also email me at dvidaal@gmail.com",
+          "error"
+        );
       }
     } catch (error) {
       console.error("Error:", error);

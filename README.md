@@ -29,6 +29,7 @@ Welcome to my portfolio repository! This project showcases my work, skills, and 
 The contact form is handled by **Netlify Forms**, so there is no server to deploy or pay for:
 
 - The form is detected automatically by Netlify on deploy (`data-netlify="true"`).
+- Form detection must be enabled in **Site configuration → Forms → Form detection** (enable it once, then redeploy).
 - Submissions are stored in the Netlify dashboard (Site configuration → Forms).
 - To receive them by email, add a **Form notification** (Site configuration → Forms → Form notifications → Email notification) with your address.
 
